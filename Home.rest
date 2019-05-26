@@ -43,7 +43,7 @@ The plugin module will be built and installed into the SoapySDR modules director
     sudo make install
 
 ^^^^^^^^^^^^^^^^^^^^^^^
-Probing Soapy Airspy
+Probing Soapy AirspyHF
 ^^^^^^^^^^^^^^^^^^^^^^^
 
 ::
